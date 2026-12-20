@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>There was a cannon – tietosuoja ja tuki</title>
+<style>
+@font-face { font-family: Fredoka; font-weight: 500 700; font-display: swap; src: url(fonts/fredoka-latin.woff2) format('woff2'), url(../../web/fonts/fredoka-latin.woff2) format('woff2'); }
+:root { color-scheme: light dark; --bg: light-dark(#74c04f, #1f3a17); --card: light-dark(#fff6e4, #2c2a20); --ink: light-dark(#2c2416, #f6eedc); --soft: light-dark(#5b4c33, #cfc3a6); --or: #f07a2a; --edge: light-dark(#8a3e10, #f09a5a); --line: light-dark(#ecdcbc, #4a4433); }
+:root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Fredoka, ui-rounded, "SF Pro Rounded", system-ui, sans-serif; overflow-x: clip; }
+header { position: relative; color: #fff; min-height: min(52vh, 470px); display: grid; align-content: end; background: #4f9a35 url(scene.jpg) center 35%/cover; padding: 24px max(16px, calc((100% - 1000px) / 2)) 28px; }
+header::before { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 35%, rgba(20, 40, 12, .82)); }
+header > * { position: relative; }
+.brand { display: flex; gap: 18px; align-items: center; }
+.brand img { width: 88px; height: 88px; border-radius: 22px; border: 3px solid #fff; box-shadow: 0 5px 0 rgba(0, 0, 0, .3); }
+h1 { margin: 0; font-size: clamp(32px, 6vw, 50px); line-height: 1.05; font-weight: 700; text-shadow: 0 3px 0 #2c5a1e; }
+header p { margin: 6px 0 0; font-size: 18px; font-weight: 500; }
+nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+nav a { color: #2c2416; background: #fff6e4; text-decoration: none; font-weight: 600; padding: 9px 18px; border-radius: 999px; box-shadow: 0 3px 0 #8a3e10; min-height: 44px; display: inline-flex; align-items: center; }
+nav a:focus-visible, a:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
+main { max-width: 1000px; margin: 0 auto; padding: 28px 16px 48px; display: grid; gap: 28px; }
+section.lang { background: var(--card); border-radius: 26px; padding: clamp(20px, 4vw, 40px); box-shadow: 0 6px 0 rgba(0, 0, 0, .18); }
+h2 { margin: 0 0 6px; font-size: clamp(28px, 4.5vw, 38px); line-height: 1.1; color: var(--ink); }
+.upd { margin: 0 0 22px; color: var(--soft); font-size: 15px; }
+.big { max-width: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; margin: 0 0 26px; padding: 0; list-style: none; }
+.big li { background: var(--or); color: #fff; border-radius: 18px; padding: 14px 16px; font-weight: 600; line-height: 1.3; box-shadow: 0 4px 0 #8a3e10; }
+.big b { display: block; font-size: 22px; }
+h3 { margin: 26px 0 6px; font-size: 21px; color: var(--edge); }
+p, ul { margin: 0 0 10px; max-width: 68ch; }
+ul { padding-left: 1.2em; }
+dl { margin: 0; } dt { font-weight: 700; margin-top: 14px; } dd { margin: 2px 0 0; max-width: 68ch; }
+hr { border: 0; border-top: 2px dashed var(--line); margin: 28px 0 4px; }
+a { color: var(--edge); }
+footer { text-align: center; color: #fff; padding: 0 16px 36px; font-size: 15px; }
+footer a { color: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="icon.png" alt="There was a cannon -pelin kuvake: kivinen tykki niityllä"><div><h1>There was a cannon</h1><p>Tietosuoja ja tuki · Privacy and support</p></div></div>
+  <nav><a href="#fi">Suomeksi</a><a href="#en">In English</a></nav>
+</header>
+<main>
+<section class="lang" id="fi" lang="fi">
+  <h2>Peli ei kerää sinusta mitään tietoja</h2>
+  <p class="upd">Päivitetty 20.12.2026. Koskee iPhone-sovellusta There was a cannon ja sen selainversiota.</p>
+  <ul class="big">
+    <li><b>Ei tietojen keruuta</b>Ei tiliä, ei analytiikkaa, ei seurantaa.</li>
+    <li><b>Ei mainoksia</b>Pelissä ei ole kolmansien osapuolten koodia.</li>
+    <li><b>Toimii ilman verkkoa</b>Peli ei itse ota yhteyttä mihinkään palvelimeen.</li>
+  </ul>
+  <h3>Mitä laitteelle tallennetaan</h3>
+  <p>Peli tallentaa vain puhelimesi omaan muistiin: asetukset (äänet, musiikki, kieli), parhaan aallon jokaisella tasolla, saavutukset, pelikertojen ja kaadettujen zombien määrän sekä tiedon siitä, onko koko peli ostettu. Nämä tiedot eivät lähde laitteelta. Ne poistuvat, kun poistat sovelluksen, ja edistymisen voi nollata pelin asetuksista.</p>
+  <h3>Game Center</h3>
+  <p>Jos olet kirjautunut Applen Game Centeriin, peli lähettää sinne parhaan aallon jokaisella tasolla ja ansaitut saavutukset. Tulostauluilla näkyy Game Center -nimimerkkisi. Tiedot käsittelee Apple oman <a href="https://www.apple.com/legal/privacy/">tietosuojakäytäntönsä</a> mukaisesti; kehittäjä näkee vain tulostaulujen sijoitukset ja nimimerkit kuten muutkin pelaajat. Game Centerin voi kytkeä pois iPhonen asetuksista (Asetukset → Game Center), ja peli toimii silloin aivan samoin.</p>
+  <h3>Koko pelin osto</h3>
+  <p>Kertaosto tehdään App Storessa, ja maksun käsittelee Apple. Kehittäjä ei saa nimeäsi, Apple ID:täsi eikä maksutietojasi. Peli kysyy iOS:ltä vain, onko osto tehty, jotta se voi avata tasot.</p>
+  <h3>Lapset</h3>
+  <p>Koska peli ei kerää tietoja keneltäkään, se ei kerää niitä myöskään lapsilta.</p>
+  <h3>Muutokset</h3>
+  <p>Jos käytäntö joskus muuttuu, päivitetty versio julkaistaan tällä sivulla ja päivämäärä vaihtuu.</p>
+  <hr>
+  <h2>Tuki</h2>
+  <dl>
+    <dt>Ostin koko pelin, mutta tasot ovat lukossa</dt>
+    <dd>Avaa Asetukset tai lukittu taso ja paina <b>Palauta ostot</b>. Käytä samaa Apple ID:tä, jolla ostit pelin. Osto toimii kaikilla laitteillasi ilman uutta maksua.</dd>
+    <dt>Ennätykseni katosivat</dt>
+    <dd>Edistyminen on tallessa vain puhelimessa, joten sovelluksen poistaminen poistaa sen. Game Centerin tulostauluille lähetetyt ennätykset säilyvät.</dd>
+    <dt>Game Center ei näy</dt>
+    <dd>Kirjaudu Game Centeriin iPhonen asetuksissa ja käynnistä peli uudelleen. Pelata voi myös ilman sitä.</dd>
+  </dl>
+</section>
+
+<section class="lang" id="en" lang="en">
+  <h2>The game collects no data about you</h2>
+  <p class="upd">Updated 20 December 2026. Covers the iPhone app There was a cannon and its browser version.</p>
+  <ul class="big">
+    <li><b>No data collected</b>No account, no analytics, no tracking.</li>
+    <li><b>No ads</b>There is no third-party code in the game.</li>
+    <li><b>Works offline</b>The game itself connects to no server.</li>
+  </ul>
+  <h3>What is stored on your device</h3>
+  <p>The game stores only in your phone's own storage: settings (sound, music, language), your best wave on each level, achievements, how many games you have played and zombies you have defeated, and whether the full game has been bought. None of this leaves the device. It is removed when you delete the app, and you can reset your progress in the game's settings.</p>
+  <h3>Game Center</h3>
+  <p>If you are signed in to Apple's Game Center, the game sends it your best wave on each level and the achievements you earn. Leaderboards show your Game Center nickname. Apple handles this data under its own <a href="https://www.apple.com/legal/privacy/">privacy policy</a>; the developer sees only leaderboard ranks and nicknames, as other players do. You can turn Game Center off in the iPhone's Settings (Settings → Game Center), and the game works exactly the same.</p>
+  <h3>Full game purchase</h3>
+  <p>The one-time purchase is made in the App Store and Apple handles the payment. The developer receives neither your name, your Apple ID nor your payment details. The game only asks iOS whether the purchase has been made, so it can unlock the levels.</p>
+  <h3>Children</h3>
+  <p>As the game collects no data from anyone, it collects none from children either.</p>
+  <h3>Changes</h3>
+  <p>If this policy ever changes, the updated version will be published on this page with a new date.</p>
+  <hr>
+  <h2>Support</h2>
+  <dl>
+    <dt>I bought the full game but the levels are locked</dt>
+    <dd>Open Settings, or a locked level, and tap <b>Restore purchases</b>. Use the Apple ID you bought the game with. The purchase works on all your devices at no extra cost.</dd>
+    <dt>My records are gone</dt>
+    <dd>Progress is kept only on the phone, so deleting the app deletes it. Records sent to the Game Center leaderboards stay there.</dd>
+    <dt>Game Center does not show up</dt>
+    <dd>Sign in to Game Center in the iPhone's Settings and restart the game. You can also play without it.</dd>
+  </dl>
+</section>
+</main>
+<footer>There was a cannon · Fredoka-fontti: SIL Open Font License 1.1</footer>
+</body>
+</html>
