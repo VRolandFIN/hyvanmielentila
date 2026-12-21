@@ -11,7 +11,7 @@
 - Works without an internet connection; only the purchase needs one.
 - No reading needed and no way to fail; nothing is locked behind levels.
 - For parents: the purchase and the For parents section are behind an adult gate, and an optional play time limit can be set from 0 minutes to 24 hours.
-- Languages: English and Finnish. The game uses the device’s language.
+- Languages: English, Finnish, German, French, Spanish and Italian. The game uses the device’s language.
 - Learning through play rather than a school app: caring for animals and plants, everyday routines (bath time, tea time, bedtime) and cause and effect.
 
 ## What children do
@@ -39,6 +39,10 @@
 
 - [English](https://vrolandfin.github.io/hyvanmielentila/): A calm, ad-free farm game for children aged 2–5
 - [Suomi](https://vrolandfin.github.io/hyvanmielentila/fi.html): Rauhallinen ja mainokseton maatilapeli 2–5-vuotiaille
+- [Deutsch](https://vrolandfin.github.io/hyvanmielentila/de.html): Ein ruhiges Bauernhofspiel ohne Werbung für Kinder von 2–5 Jahren
+- [Français](https://vrolandfin.github.io/hyvanmielentila/fr.html): Un jeu de ferme calme et sans pub pour les 2–5 ans
+- [Español](https://vrolandfin.github.io/hyvanmielentila/es.html): Un juego de granja tranquilo y sin anuncios para niños de 2 a 5 años
+- [Italiano](https://vrolandfin.github.io/hyvanmielentila/it.html): Un gioco di fattoria tranquillo e senza pubblicità per bambini da 2 a 5 anni
 - [Support](https://vrolandfin.github.io/hyvanmielentila/tuki.html#en)
 - [Privacy policy](https://vrolandfin.github.io/hyvanmielentila/tietosuoja.html#en)
 
