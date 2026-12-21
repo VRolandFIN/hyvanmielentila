@@ -19,39 +19,123 @@
 <meta property="og:title" content="Good Mood Farm – juego de granja tranquilo y sin anuncios para niños de 2 a 5 años (iPhone y iPad)">
 <meta property="og:description" content="Good Mood Farm es un juego de granja tranquilo para niños de 2 a 5 años: sin anuncios, sin leer y sin internet. Gratis 20 minutos cada vez o con una sola compra.">
 <meta property="og:url" content="https://vrolandfin.github.io/hyvanmielentila/es.html">
-<meta property="og:image" content="https://vrolandfin.github.io/hyvanmielentila/kuvat/ikoni.png">
+<meta property="og:image" content="https://vrolandfin.github.io/hyvanmielentila/kuvat/tila-3x2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
 <meta property="og:locale" content="es_ES">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
 <style>
-  :root { --sky: #cfeefc; --card: #fffdf8; --ink: #3b2a22; --soft: #6b5446; --line: #5a3d2b; --leaf: #4f9a36; }
+  :root {
+    color-scheme: light dark;
+    --tausta: #f7f4ee; --pinta: #fdfbf7; --nosto: #efe9df;
+    --teksti: #1f1b16; --toinen: #5e554a; --viiva: rgb(31 27 22 / 0.1);
+    --korostus: #3d7a2a; --korostuksella: #ffffff; --korostus-tumma: #336a23; --linkki: #336a23;
+    --varjo: 0 8px 24px rgb(31 27 22 / 0.08);
+    --verso: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 15V8.4' stroke='black' stroke-width='1.8' stroke-linecap='round' fill='none'/%3E%3Cpath d='M8 9.2C7.6 5.8 5.4 4 1.8 4.3 2 7.8 4.5 9.5 8 9.2Z'/%3E%3Cpath d='M8 8C8.4 4.8 10.6 3 14.2 3.2 14 6.7 11.5 8.3 8 8Z'/%3E%3C/svg%3E");
+    --kayra: cubic-bezier(0.22, 1, 0.36, 1);
+  }
   @media (prefers-color-scheme: dark) {
-    :root { --sky: #1d2b33; --card: #2a2420; --ink: #f6ead8; --soft: #d6c3ad; --line: #a88a70; --leaf: #8fd16a; }
+    :root {
+      --tausta: #161513; --pinta: #1c1a18; --nosto: #262421;
+      --teksti: #efe9de; --toinen: #aaa398; --viiva: rgb(239 233 222 / 0.1);
+      --korostus: #8fcf6a; --korostuksella: #161513; --korostus-tumma: #a3db82; --linkki: #a3db82;
+      --varjo: 0 8px 24px rgb(0 0 0 / 0.4);
+    }
   }
   * { box-sizing: border-box; }
   body {
-    margin: 0; background: var(--sky); color: var(--ink);
-    font: 17px/1.55 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
-    padding: 24px 16px 48px;
+    margin: 0; background: var(--tausta); color: var(--teksti); overflow-wrap: break-word;
+    font: 400 17px/1.6 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
   }
-  main { max-width: 680px; margin: 0 auto; }
-  header { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
-  header img { width: 72px; height: 72px; border-radius: 17px; border: 3px solid var(--line); flex: none; }
-  header p { margin: 2px 0 0; color: var(--soft); }
-  h1 { font-size: 28px; line-height: 1.15; margin: 0; }
-  .vastaus { font-size: 19px; margin: 0 0 18px; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: var(--linkki); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:focus-visible, summary:focus-visible { outline: 2px solid var(--korostus); outline-offset: 2px; border-radius: 8px; }
+  .rivi { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  .ikoni { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  .yla { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+  .merkki { display: inline-flex; align-items: center; gap: 12px; color: var(--teksti); text-decoration: none; font-size: 17px; font-weight: 600; }
+  .merkki img { width: 32px; height: 32px; border-radius: 8px; }
+  .kielet { position: relative; }
+  .kielet summary {
+    display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border-radius: 10px;
+    color: var(--toinen); font-size: 15px; font-weight: 500; cursor: pointer; list-style: none;
+    transition: background-color 150ms var(--kayra), color 150ms var(--kayra);
+  }
+  .kielet summary::-webkit-details-marker { display: none; }
+  .kielet summary:hover, .kielet[open] summary { background: var(--nosto); color: var(--teksti); }
+  .kielet ul {
+    position: absolute; right: 0; top: 44px; z-index: 2; min-width: 176px; margin: 0; padding: 4px; list-style: none;
+    background: var(--pinta); border: 1px solid var(--viiva); border-radius: 12px; box-shadow: var(--varjo);
+  }
+  .kielet a { display: flex; align-items: center; height: 36px; padding: 0 12px; border-radius: 8px; color: var(--teksti); text-decoration: none; font-size: 15px; }
+  .kielet a:hover, .kielet a[aria-current] { background: var(--nosto); }
+
+  .sankari { display: grid; gap: 20px; padding-top: 48px; padding-bottom: 40px; }
+  h1 { margin: 0; font-size: clamp(36px, 22px + 2.6vw, 60px); line-height: 1.06; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance; }
+  .vastaus { margin: 0; max-width: 36rem; font-size: 17px; line-height: 1.6; color: var(--toinen); }
+  .toiminnot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin: 8px 0 0; }
   .lataa {
-    display: inline-block; background: var(--leaf); color: var(--card); text-decoration: none; font-weight: 700;
-    font-size: 19px; padding: 12px 24px; border: 3px solid var(--line); border-radius: 999px;
+    display: inline-flex; align-items: center; height: 48px; padding: 0 20px; border-radius: 12px;
+    background: var(--korostus); color: var(--korostuksella); font-size: 17px; font-weight: 500; text-decoration: none;
+    transition: background-color 150ms var(--kayra), transform 150ms var(--kayra);
   }
-  .kuvat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px 0; }
-  .kuvat img { display: block; width: 100%; height: auto; border: 3px solid var(--line); border-radius: 16px; }
-  section { background: var(--card); border: 3px solid var(--line); border-radius: 22px; padding: 20px 20px 8px; margin-bottom: 20px; }
-  h2 { font-size: 21px; margin: 0 0 12px; }
-  h3 { font-size: 17px; margin: 18px 0 4px; }
-  p, li { overflow-wrap: anywhere; }
-  ul { padding-left: 22px; }
-  a { color: var(--leaf); font-weight: 600; }
-  footer { margin-top: 24px; color: var(--soft); font-size: 15px; }
-  footer a[aria-current] { color: var(--ink); text-decoration: none; }
+  .lataa:hover { background: var(--korostus-tumma); }
+  .lataa:active { transform: scale(0.98); }
+  .lisaa { display: inline-flex; align-items: center; gap: 8px; height: 48px; color: var(--teksti); font-weight: 500; text-decoration: none; }
+  .lisaa:hover { text-decoration: underline; }
+
+  .maisema { display: block; max-width: 1440px; margin: 0 auto; padding: 0 20px; }
+  .maisema img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 16px; }
+
+  .kuvat {
+    display: grid; grid-auto-flow: column; grid-auto-columns: 72%; gap: 16px; margin: 48px -20px 0; padding: 0 20px 8px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px;
+  }
+  .kuvat figure { margin: 0; scroll-snap-align: start; }
+  .kuvat img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; }
+  .kuvat figcaption { margin-top: 12px; font-size: 15px; line-height: 1.4; color: var(--toinen); }
+
+  .osio { padding: 48px 0; border-top: 1px solid var(--viiva); }
+  .kuvat + .osio { margin-top: 48px; }
+  .osio h2 { margin: 0 0 16px; font-size: 26px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; text-wrap: balance; }
+  .osio > p { margin: 0; max-width: 40rem; }
+  .osio ul { display: grid; gap: 8px; max-width: 42rem; margin: 0; padding: 0; list-style: none; }
+  .osio li { position: relative; padding-left: 28px; }
+  .osio li::before {
+    content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; background: var(--korostus);
+    -webkit-mask: var(--verso) center / contain no-repeat; mask: var(--verso) center / contain no-repeat;
+  }
+  #kysymykset h3 { margin: 24px 0 0; padding-top: 24px; border-top: 1px solid var(--viiva); font-size: 18px; line-height: 1.4; font-weight: 500; }
+  #kysymykset h3:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+  #kysymykset p { margin: 8px 0 0; max-width: 40rem; color: var(--toinen); }
+
+  .loppu { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding: 48px 0; border-top: 1px solid var(--viiva); }
+  .loppu img { width: 64px; height: 64px; border-radius: 14px; }
+  .loppu .nimi { flex: 1 1 12rem; margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; }
+  .loppu .toiminnot { margin: 0; }
+  footer { padding-top: 32px; padding-bottom: 48px; border-top: 1px solid var(--viiva); font-size: 15px; color: var(--toinen); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+  footer p { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 12px 0 0; }
+  footer a { color: var(--toinen); }
+  footer a[aria-current] { color: var(--teksti); text-decoration: none; font-weight: 500; }
+
+  @media (min-width: 720px) {
+    .rivi, .maisema { padding: 0 24px; }
+    .maisema img { aspect-ratio: 1920 / 823; border-radius: 20px; }
+    .kuvat { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 64px 0 0; padding: 0; overflow: visible; }
+  }
+  @media (min-width: 960px) {
+    .sankari { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 32px 64px; align-items: start; padding-top: 96px; padding-bottom: 64px; }
+    .sankari h1 { grid-column: 1; grid-row: 1; }
+    .vastaus { grid-column: 2; grid-row: 1 / span 2; font-size: 18px; }
+    .sankari .toiminnot { grid-column: 1; grid-row: 2; align-self: end; margin: 0; }
+    .osio { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: 64px; padding: 64px 0; }
+    .osio h2 { margin: 0; }
+    .kuvat + .osio { margin-top: 64px; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -70,9 +154,9 @@
    ],
    "image": "https://vrolandfin.github.io/hyvanmielentila/kuvat/ikoni.png",
    "screenshot": [
-    "https://vrolandfin.github.io/hyvanmielentila/kuvat/es-1.jpg",
-    "https://vrolandfin.github.io/hyvanmielentila/kuvat/es-2.jpg",
-    "https://vrolandfin.github.io/hyvanmielentila/kuvat/es-3.jpg"
+    "https://vrolandfin.github.io/hyvanmielentila/kuvat/nuppu-piha.jpg",
+    "https://vrolandfin.github.io/hyvanmielentila/kuvat/nuppu-pyora.jpg",
+    "https://vrolandfin.github.io/hyvanmielentila/kuvat/nuppu-kakku.jpg"
    ],
    "operatingSystem": "iOS 16.4 or later, iPadOS 16.4 or later",
    "applicationCategory": "GameApplication",
@@ -195,22 +279,37 @@
 </script>
 </head>
 <body>
+<header class="yla rivi">
+  <a class="merkki" href="es.html"><img src="kuvat/ikoni.png" width="32" height="32" alt="">Good Mood Farm</a>
+  <details class="kielet">
+    <summary><svg class="ikoni" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg><span>Español</span><svg class="ikoni" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <ul>
+      <li><a href="./" hreflang="en" lang="en">English</a></li>
+      <li><a href="fi.html" hreflang="fi" lang="fi">Suomi</a></li>
+      <li><a href="de.html" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="fr.html" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="es.html" aria-current="page">Español</a></li>
+      <li><a href="it.html" hreflang="it" lang="it">Italiano</a></li>
+    </ul>
+  </details>
+</header>
 <main>
-  <header>
-    <img src="kuvat/ikoni.png" width="72" height="72" alt="">
-    <div>
-      <h1>Good Mood Farm</h1>
-      <p>Un juego de granja tranquilo y sin anuncios para niños de 2 a 5 años</p>
-    </div>
-  </header>
-  <p class="vastaus">Good Mood Farm es un juego de granja tranquilo y sin anuncios para niños de 2 a 5 años en iPhone y iPad. No hace falta leer, nada mete prisa y el juego funciona sin conexión a internet. Los peques cuidan de los animales, visitan el zoo, suben a la noria y hornean un pastel para sus amigos. Se puede jugar gratis 20 minutos cada vez, y una compra única desbloquea el tiempo de juego ilimitado: sin suscripción, sin registro y sin recopilar datos.</p>
-  <p><a class="lataa" href="https://apps.apple.com/es/app/good-mood-farm/id6829867148">Descargar en el App Store</a></p>
+  <section class="sankari rivi">
+    <h1>Un juego de granja tranquilo y sin anuncios para niños de 2 a 5 años</h1>
+    <p class="vastaus">Good Mood Farm es un juego de granja tranquilo y sin anuncios para niños de 2 a 5 años en iPhone y iPad. No hace falta leer, nada mete prisa y el juego funciona sin conexión a internet. Los peques cuidan de los animales, visitan el zoo, suben a la noria y hornean un pastel para sus amigos. Se puede jugar gratis 20 minutos cada vez, y una compra única desbloquea el tiempo de juego ilimitado: sin suscripción, sin registro y sin recopilar datos.</p>
+    <p class="toiminnot"><a class="lataa" href="https://apps.apple.com/es/app/good-mood-farm/id6829867148">Descargar en el App Store</a><a class="lisaa" href="#kysymykset">Preguntas y respuestas<svg class="ikoni" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m7-7-7 7-7-7"/></svg></a></p>
+  </section>
+  <picture class="maisema">
+    <source media="(min-width: 720px)" srcset="kuvat/tila-21x9.jpg" width="1920" height="823">
+    <img src="kuvat/tila-3x2.jpg" width="1200" height="800" alt="Nuppu en la granja con los animales" fetchpriority="high">
+  </picture>
+  <div class="rivi">
   <div class="kuvat">
-    <img src="kuvat/es-1.jpg" width="600" height="1304" alt="Nuppu en la granja con los animales" loading="lazy">
-    <img src="kuvat/es-2.jpg" width="600" height="1304" alt="La noria del parque de atracciones" loading="lazy">
-    <img src="kuvat/es-3.jpg" width="600" height="1304" alt="Hornear un pastel en la cocina de la casita" loading="lazy">
+    <figure><img src="kuvat/nuppu-piha.jpg" width="640" height="800" alt="Nuppu en la granja con los animales" loading="lazy"><figcaption>Nuppu en la granja con los animales</figcaption></figure>
+    <figure><img src="kuvat/nuppu-pyora.jpg" width="640" height="800" alt="La noria del parque de atracciones" loading="lazy"><figcaption>La noria del parque de atracciones</figcaption></figure>
+    <figure><img src="kuvat/nuppu-kakku.jpg" width="640" height="800" alt="Hornear un pastel en la cocina de la casita" loading="lazy"><figcaption>Hornear un pastel en la cocina de la casita</figcaption></figure>
   </div>
-  <section>
+  <section class="osio">
     <h2>En la granja</h2>
     <ul>
       <li>Regar las zanahorias, las fresas y las calabazas</li>
@@ -220,7 +319,7 @@
       <li>Enseñar trucos al perro: sentado, rueda y trae el palo</li>
     </ul>
   </section>
-  <section>
+  <section class="osio">
     <h2>Para jugar</h2>
     <ul>
       <li>Visitar el zoo: dar de comer a la jirafa, los pingüinos, el hipopótamo y el panda, y ver cómo los demás animales hacen su propio espectáculo</li>
@@ -238,7 +337,7 @@
       <li>Tomar el té en la casita e irse a la cama por la noche</li>
     </ul>
   </section>
-  <section>
+  <section class="osio">
     <h2>Pensado para los peques</h2>
     <ul>
       <li>No hace falta leer: las imágenes y los sonidos muestran qué hacer</li>
@@ -248,16 +347,17 @@
       <li>Funciona sin conexión a internet</li>
     </ul>
   </section>
-  <section>
+  <section class="osio">
     <h2>Tiempo de juego</h2>
     <p>En la versión gratuita, Nuppu se duerme tras 20 minutos de juego y se despierta 4 horas después. Los descansos devuelven tiempo de juego poco a poco. Una compra única hace que el tiempo de juego sea ilimitado, y si quieres puedes poner tu propio límite. La compra y la sección «Para padres» están protegidas por un control para adultos, y la compra funciona con En familia.</p>
   </section>
-  <section>
+  <section class="osio">
     <h2>Aprender jugando</h2>
     <p>Good Mood Farm es juego tranquilo y no una app escolar. Los niños practican cosas del día a día a su ritmo: cuidar de animales y plantas, rutinas como el baño, la hora del té y la hora de dormir, y la causa y el efecto, como las zanahorias regadas que crecen. Las imágenes y los sonidos marcan el camino, así que no hace falta leer y no se puede fallar.</p>
   </section>
-  <section id="kysymykset">
+  <section id="kysymykset" class="osio">
     <h2>Preguntas y respuestas</h2>
+    <div>
     <h3>¿Para quién es Good Mood Farm?</h3>
     <p>Para niños de unos 2 a 5 años. No hay nada que leer y no se puede fallar, así que hasta un niño de dos años puede jugar. El juego está en la categoría Niños de Apple para 5 años o menos y tiene una clasificación de 4+.</p>
     <h3>¿Tiene anuncios Good Mood Farm?</h3>
@@ -278,12 +378,23 @@
     <p>No. El juego es solo para iPhone y iPad, y necesita iOS o iPadOS 16.4 o posterior.</p>
     <h3>¿En qué idiomas está el juego?</h3>
     <p>En inglés, finés, alemán, francés, español e italiano. El juego usa el idioma del dispositivo.</p>
+    </div>
   </section>
-  <p><a class="lataa" href="https://apps.apple.com/es/app/good-mood-farm/id6829867148">Descargar en el App Store</a></p>
-  <footer>
-    <nav><a href="./" hreflang="en" lang="en">English</a> · <a href="fi.html" hreflang="fi" lang="fi">Suomi</a> · <a href="de.html" hreflang="de" lang="de">Deutsch</a> · <a href="fr.html" hreflang="fr" lang="fr">Français</a> · <a href="es.html" aria-current="page">Español</a> · <a href="it.html" hreflang="it" lang="it">Italiano</a></nav>
-    <p><a href="tuki.html#es">Soporte</a> · <a href="tietosuoja.html#es">Política de privacidad</a></p>
-  </footer>
+  <section class="loppu">
+    <img src="kuvat/ikoni.png" width="64" height="64" alt="">
+    <p class="nimi">Good Mood Farm</p>
+    <p class="toiminnot"><a class="lataa" href="https://apps.apple.com/es/app/good-mood-farm/id6829867148">Descargar en el App Store</a></p>
+  </section>
+  </div>
 </main>
+<footer class="rivi">
+  <nav><a href="./" hreflang="en" lang="en">English</a>
+    <a href="fi.html" hreflang="fi" lang="fi">Suomi</a>
+    <a href="de.html" hreflang="de" lang="de">Deutsch</a>
+    <a href="fr.html" hreflang="fr" lang="fr">Français</a>
+    <a href="es.html" aria-current="page">Español</a>
+    <a href="it.html" hreflang="it" lang="it">Italiano</a></nav>
+  <p><a href="tuki.html#es">Soporte</a><a href="tietosuoja.html#es">Política de privacidad</a></p>
+</footer>
 </body>
 </html>
