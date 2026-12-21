@@ -1,0 +1,47 @@
+# Good Mood Farm
+
+> Good Mood Farm (Finnish name: Hyvän mielen tila) is a calm, ad-free farm game for children aged 2–5 on iPhone and iPad. No reading, no internet connection and no sign-in are needed, and no data is collected. Children can play free 20 minutes at a time; a one-time purchase (US$3.99 or €3.99) unlocks unlimited play. No subscription.
+
+## Key facts
+
+- Age: 2–5. In Apple’s Kids category (ages 5 and under), rated 4+.
+- Devices: iPhone and iPad, iOS or iPadOS 16.4 or later. Not available on Android.
+- Price: free download. Free play lasts 20 minutes at a time, then Nuppu sleeps for 4 hours, and breaks give play time back little by little. A one-time purchase (US$3.99 or €3.99, the price varies by country) unlocks unlimited play. No subscription. The purchase supports Family Sharing.
+- No ads. No sign-in. No analytics or tracking; the App Store privacy label is Data Not Collected.
+- Works without an internet connection; only the purchase needs one.
+- No reading needed and no way to fail; nothing is locked behind levels.
+- For parents: the purchase and the For parents section are behind an adult gate, and an optional play time limit can be set from 0 minutes to 24 hours.
+- Languages: English and Finnish. The game uses the device’s language.
+- Learning through play rather than a school app: caring for animals and plants, everyday routines (bath time, tea time, bedtime) and cause and effect.
+
+## What children do
+
+- Water the carrots, strawberries and pumpkins
+- Brush the sheep, scratch the pig, feed the hens and the horse
+- Collect honey from the bees and apples from the tree
+- Go fishing from the dock and pull up nets from the boat
+- Teach the dog tricks: sit, roll over and fetch the stick
+- Visit the zoo: feed the giraffe, the penguins, the hippo and the panda, and watch the other animals put on their own little shows
+- Take the water bus to the amusement park: the Ferris wheel, the carousel, the Caterpillar Coaster and the ice cream stand are waiting
+- Climb, bounce on the trampolines and dive into the ball pit at the indoor playground
+- Bake a cake in the cottage kitchen, and friends come over for a cake party
+- Splash in a bubble bath and dry off with a towel
+- Read a picture book, build a block tower and ride the tricycle
+- Go down the slide and ride the seesaw at the playground
+- Build sandcastles, skip stones and fly a kite at the beach
+- Row around the island
+- Swing, kick a ball, and play tag and hide and seek with Bunny, Fox and Mouse
+- Jump in puddles after a rain shower and watch the rainbow
+- Pick clothes from the wardrobe and try on hats in front of the mirror
+- Have tea in the cottage and go to bed in the evening
+
+## Pages
+
+- [English](https://vrolandfin.github.io/hyvanmielentila/): A calm, ad-free farm game for children aged 2–5
+- [Suomi](https://vrolandfin.github.io/hyvanmielentila/fi.html): Rauhallinen ja mainokseton maatilapeli 2–5-vuotiaille
+- [Support](https://vrolandfin.github.io/hyvanmielentila/tuki.html#en)
+- [Privacy policy](https://vrolandfin.github.io/hyvanmielentila/tietosuoja.html#en)
+
+## App Store
+
+- [Good Mood Farm on the App Store](https://apps.apple.com/us/app/good-mood-farm/id6829867148)
