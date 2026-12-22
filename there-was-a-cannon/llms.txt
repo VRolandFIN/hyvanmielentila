@@ -1,0 +1,46 @@
+# There was a cannon
+
+> A zombie wave defense game with roguelike upgrades for iPhone. The player turns one stone cannon and it fires by itself. Works offline, no ads, no data collected. Free to start; a one-time purchase (€3.99, varies by country) unlocks the full game.
+
+## Key facts
+
+- Status: finished, coming soon to the App Store (not yet available to download)
+- Device: iPhone with iOS 15 or later, landscape. No Android version.
+- Genre: action, casual, wave defense, roguelike. Single player.
+- Price: free download. Meadow and Snowy Forest and their 4 challenges are free with no wave limit. One non-consumable purchase (€3.99, varies by country) unlocks Desert, Autumn Forest, Lava Mountain, their 12 challenges and all future levels. No subscription.
+- No ads, no account, no analytics, no third-party code. Progress is stored on the phone. Apple's Game Center is optional.
+- Works offline; only the purchase and Game Center need a connection.
+- Languages: English and Finnish.
+- Style: hand-coded cartoon graphics, original music for each level, no blood.
+
+## How it plays
+
+- Hold the left half of the screen to turn the cannon counter-clockwise, the right half to turn it clockwise. The cannon fires all the time.
+- After every wave the player picks one of three upgrades. There are four skill slots.
+- Buffs (always on, most of them stack): Triple Shot (Fires three cannonballs in a fan); Rapid Fire (Fires 25% more often); Heavy Balls (+1 damage on every hit); Pierce (A cannonball goes through one zombie); Quick Turn (The cannon turns 30% faster); Explosive Balls (Hits explode and hurt zombies nearby); Rear Gun (Also fires straight backwards); Extra Heart (+1 heart and all hearts refilled); Frost Balls (Hits slow a zombie for a moment); Sharp Aim (15% chance of triple damage).
+- Skills (own button, recharge time): Shockwave (A blast wave pushes the zombies far back); Deep Freeze (Freezes every zombie for 3 seconds); Ball Ring (Fires 18 cannonballs in every direction); Overdrive (Triple fire rate for 5 seconds); Lightning (Lightning jumps through six zombies); Bomb Rain (Eight bombs drop on the zombies); Whirl (The cannon spins three times, firing four times as fast).
+- Boosts (next wave only; Repair works at once): Giant Balls (Cannonballs are twice as big and deal +2 damage); Homing Balls (Cannonballs curve a little toward a zombie ahead); Ricochet (Every hit bounces on to two more zombies); Slowdown (Zombies walk at half speed); Repair (All hearts back at once).
+- Cursed pacts (offered after bosses, last the whole run): Glass Cannon (upside: Damage +60%. Price: Only one heart, and no extra hearts are offered.); Rage (upside: Fire rate +35%. Price: The cannon turns 30% slower.); Gamble (upside: After the next wave you get two upgrades. Price: The next wave has twice the zombies.); Bloodlust (upside: Every 60th kill restores a heart. Price: Extra Heart and Repair are no longer offered.); Haste (upside: Skills recharge 35% faster. Price: Zombies are 20% faster.); Heavy Barrel (upside: +2 damage on every hit. Price: Fire rate 30% slower.)
+- Enemies: Walkers come in crowds and runners in a hurry. Brutes take a beating, shield bearers block cannonballs and bloaters burst into mini zombies. Every fifth wave brings a boss: the Giant, the Summoner or the Charger.
+- Levels: Meadow, Snowy Forest, Desert, Autumn Forest, Lava Mountain. Reaching wave 10 on a level opens the next. Waves never end.
+- Challenges (16): One Barrel, Glass Cannon, Back to Back, Ice Age, Eye of the Storm, Spearhead, Bloodlust, Sharpshooter, By a Thread, Whirlwind, Demolition, Devil's Bargain, Ring of Fire, Gunner, Boss Hunt, Last Stand.
+- 46 achievements and 5 Game Center leaderboards.
+
+## Questions
+
+- When will the game be out? There was a cannon is finished and on its way to the App Store. The link will appear on this page on release day.
+- Which devices does it run on? iPhones with iOS 15 or later. There is no Android version.
+- Does it work offline? Yes. The whole game works without a connection. Only the purchase and Game Center need one.
+- Is it free? The download and the first two levels are free, with no wave limit. A one-time purchase of €3.99 (the price varies by country) unlocks the other three levels, their challenges and all future levels. There is no subscription.
+- Are there ads? No. There are no ads and no third-party code in the game.
+- Does it collect data? No. Progress is stored on your phone. If you use Apple’s Game Center, your records and achievements are sent there.
+- How do you play? Hold the left half of the screen to turn the cannon counter-clockwise and the right half to turn it clockwise. It fires by itself. After each wave you pick one of three upgrades.
+- Is it a tower defense game? It is close to one, but you have a single cannon that you aim yourself instead of building towers. Upgrades are picked during the run, as in roguelikes.
+- Is it scary or gory? No. The zombies are cartoon characters and there is no blood.
+- Which languages are there? English and Finnish. The game follows the phone’s language, and you can switch in the settings.
+
+## Pages
+
+- [English](https://vrolandfin.github.io/hyvanmielentila/there-was-a-cannon/)
+- [Suomi](https://vrolandfin.github.io/hyvanmielentila/there-was-a-cannon/fi.html): zombipuolustuspeli iPhonelle
+- [Privacy and support](https://vrolandfin.github.io/hyvanmielentila/there-was-a-cannon/support.html#en)
