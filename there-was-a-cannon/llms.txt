@@ -43,4 +43,5 @@
 
 - [English](https://vrolandfin.github.io/hyvanmielentila/there-was-a-cannon/)
 - [Suomi](https://vrolandfin.github.io/hyvanmielentila/there-was-a-cannon/fi.html): zombipuolustuspeli iPhonelle
+- [Press kit](https://vrolandfin.github.io/hyvanmielentila/there-was-a-cannon/press.html): facts, screenshots, trailer
 - [Privacy and support](https://vrolandfin.github.io/hyvanmielentila/there-was-a-cannon/support.html#en)
