@@ -22,7 +22,7 @@
 - Boosts (next wave only; Repair works at once): Giant Balls (Cannonballs are twice as big and deal +2 damage); Homing Balls (Cannonballs curve a little toward a zombie ahead); Ricochet (Every hit bounces on to two more zombies); Slowdown (Zombies walk at half speed); Repair (All hearts back at once).
 - Cursed pacts (offered after bosses, last the whole run): Glass Cannon (upside: Damage +60%. Price: Only one heart, and no extra hearts are offered.); Rage (upside: Fire rate +35%. Price: The cannon turns 30% slower.); Gamble (upside: After the next wave you get two upgrades. Price: The next wave has twice the zombies.); Bloodlust (upside: Every 60th kill restores a heart. Price: Extra Heart and Repair are no longer offered.); Haste (upside: Skills recharge 35% faster. Price: Zombies are 20% faster.); Heavy Barrel (upside: +2 damage on every hit. Price: Fire rate 30% slower.)
 - Enemies: Walkers come in crowds and runners in a hurry. Brutes take a beating, shield bearers block cannonballs and bloaters burst into mini zombies. Every fifth wave brings a boss: the Giant, the Summoner or the Charger.
-- Levels: Meadow, Snowy Forest, Desert, Autumn Forest, Lava Mountain. Reaching wave 10 on a level opens the next. Waves never end.
+- Levels: Meadow, Snowy Forest, Desert, Autumn Forest, Lava Mountain. Reaching wave 10 on Meadow opens Snowy Forest; the full game opens every level right away. Waves never end.
 - Challenges (16): One Barrel, Glass Cannon, Back to Back, Ice Age, Eye of the Storm, Spearhead, Bloodlust, Sharpshooter, By a Thread, Whirlwind, Demolition, Devil's Bargain, Ring of Fire, Gunner, Boss Hunt, Last Stand.
 - 46 achievements and 5 Game Center leaderboards.
 
